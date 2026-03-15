@@ -1,0 +1,10 @@
+# Credentials — never commit these
+credentials.json
+service_account.json
+token.pickle
+
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
